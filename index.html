@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Персональное портфолио и проекты" />
+  <title>Кирилл — Портфолио</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css" 
+</head>
+<body>
+  <header class="hero" id="home">
+    <div class="hero-copy">
+      <nav class="top-nav"><a href="#home">ПОРТФОЛИО</a><a href="#contact">КОНТАКТЫ</a></nav>
+      <div class="intro-name">
+        <span class="eyebrow">ПРИВЕТ, Я</span>
+        <h1>Кирилл</h1>
+        <p>Веб-дизайнер &nbsp;·&nbsp; Разработчик</p>
+        <div class="socials" aria-label="Социальные сети">
+          <a href="#contact" aria-label="Instagram">ig</a><a href="#contact" aria-label="Behance">Be</a><a href="#contact" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <span class="hero-index">01 / 04</span>
+    </div>
+    <div class="hero-photo">
+      <img src="gg.jpg" alt="Портрет автора портфолио" />
+      <span class="photo-tag">не мое фото</span>
+    </div>
+  </header>
+
+  <section class="ticker">
+    <div><span>✳</span> не СОЗДАЮ ЦИФРОВЫЕ ВПЕЧАТЛЕНИЯ <span>✳</span> ДИЗАЙН • КОД • ИДЕИ <span>✳</span> не СОЗДАЮ ЦИФРОВЫЕ ВПЕЧАТЛЕНИЯ</div>
+  </section>
+
+  <main>
+    <section class="about section" id="about">
+      <div class="section-top"><span class="section-number">01 — ОБО МНЕ</span><span class="small-line"></span></div>
+      <h2 class="outlined-title">НЕМНОГО<br>ОБО МНЕ</h2>
+      <p class="section-lead">Привет! Я — Кирилл, который изучает языки прогроморования и получает новые знания с каждым годом.</p>
+      <div class="about-grid">
+        <div><span class="label">ИМЯ</span><p>Кирилл</p></div>
+        <div><span class="label">РОД ДЕЯТЕЛЬНОСТИ</span><p>Дизайн и разработка</p></div>
+        <div><span class="label">ОПЫТ</span><p>учусь</p></div>
+        <div><span class="label">ЛОКАЦИЯ</span><p>Челябинск, Россия</p></div>
+      </div>
+      <a class="outline-button" href="#contact">СВЯЗАТЬСЯ СО МНОЙ <span>↗</span></a>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-top"><span class="section-number">02 — МОИ НАВЫКИ</span><span class="small-line"></span></div>
+      <h2>ЧТО Я УМЕЮ</h2>
+      <p class="muted">Инструменты, с которыми я работаю каждый день.</p>
+      <div class="skill-group">
+        <h3>ДИЗАЙН И ГРАФИКА</h3>
+        <div class="skill-list">
+          <div class="skill"><span class="skill-icon blue">F</span><b>Figma</b></div>
+          <div class="skill"><span class="skill-icon pink">Ai</span><b>Illustrator</b></div>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3>РАЗРАБОТКА</h3>
+        <div class="skill-list">
+          <div class="skill"><span class="skill-icon cyan">html</span><b>HTML</b></div>
+          <div class="skill"><span class="skill-icon violet">css</span><b>CSS</b></div>
+          <div class="skill"><span class="skill-icon red">JS</span><b>JavaScript</b></div>
+        </div>
+      </div>
+      <div class="skill-group languages">
+        <h3>ЯЗЫКИ</h3>
+        <div class="language-list"><div><span>🇷🇺</span><b>Русский</b><small>Родной</small></div><div><span>🇬🇧</span><b>Английский</b><small>Средний</small></div>
+      </div>
+    </section>
+
+    <section class="work-banner"><div><span>03 — ИЗБРАННЫЕ РАБОТЫ</span><h2>МОИ ПРОЕКТЫ</h2><p>Их к сожилению нету.</p></div><a href="#projects" aria-label="Смотреть проекты">↓</a></section>
+
+    <section class="projects" id="projects">
+      <a class="project project-large" href="#contact"><img src="" alt="Неоновый цифровой проект"><span class="project-caption"><b>01 / DIGITAL EXPERIENCE</b><small>Концепт цифрового продукта ↗</small></span></a>
+      <a class="project" href="#contact"><img src="" alt="Графический дизайн"><span class="project-caption"><b>02 / BRAND IDENTITY</b><small>Визуальная айдентика ↗</small></span></a>
+      <a class="project" href="#contact"><img src="" alt="Абстрактный дизайн"><span class="project-caption"><b>03 / WEB DESIGN</b><small>Дизайн веб-сайта ↗</small></span></a>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="section-top"><span class="section-number">04 — КОНТАКТЫ</span><span class="small-line"></span></div>
+      <h2 class="outlined-title">ДАВАЙТЕ<br>РАБОТАТЬ ВМЕСТЕ</h2>
+      <p class="section-lead">Есть идея или интересный проект? Напиши мне — обсудим детали.</p>
+      <form id="contact-form">
+        <label>ВАШЕ ИМЯ<input type="text" name="name" placeholder="Как к вам обращаться?" required></label>
+        <label>ЭЛЕКТРОННАЯ ПОЧТА<input type="email" name="email" placeholder="mail@example.com" required></label>
+        <label>СООБЩЕНИЕ<textarea name="message" rows="3" placeholder="Расскажите о вашем проекте..." required></textarea></label>
+        <button class="outline-button" type="submit">ОТПРАВИТЬ СООБЩЕНИЕ <span>↗</span></button>
+        <p class="form-note" id="form-note">Форма демонстрационная: подключи сервис отправки, чтобы получать сообщения.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="back-top" href="#home">↑ НАВЕРХ</a><p>Кирилл © <span id="year"></span></p><div class="footer-socials"><a href="#contact">IG</a><a href="#contact">BE</a><a href="#contact">IN</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
